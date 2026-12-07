@@ -4,6 +4,15 @@ An end-to-end data analytics project analyzing app categories, ratings, user rev
 
 ## Dashboard Preview
 
+
+<img width="1266" height="674" alt="dashboard 1" src="https://github.com/user-attachments/assets/3c501842-7ac9-464f-8579-74aff21e2169" />
+
+
+
+
+<img width="1217" height="673" alt="dashboard 2" src="https://github.com/user-attachments/assets/aa2d385c-b97a-42bc-8f44-1005dcc09c9c" />
+
+
 ## Tools Used
 * **Excel:** Initial data cleaning, removing duplicates, and formatting columns.
 * **MySQL:** Data exploration, aggregations, and answering key business questions.
